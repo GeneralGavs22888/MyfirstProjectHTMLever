@@ -1,0 +1,105 @@
+<HTML>
+<Head>
+<style>
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+  }
+</style>
+
+<nav align = "center" style = "background-color:black;padding: 20px;">
+<font face = "Helvetica">
+<a href = "index.html">Главная</a>
+<a href = "gallery.html">Фото галерея</a>
+<a href = "system.html">Система поясов</a>
+<a href = "about_us.html">О нас</a>
+</font>
+</nav>
+<style>
+    body{
+    margin: 0;  
+    padding: 0;
+    font-family: Helvetica;
+   }
+   .NIK2026{
+    text-align: center;
+    margin-left: 30px;
+    margin-right: 30px;
+     }
+   .gallery{
+  border-radius: 10px;
+  gap: 70px;
+  display:flex;
+  cursor: pointer;
+   }
+  img{
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  }
+
+@keyframes pageIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px); /* Страница начинается чуть ниже */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    /* В конце встает на свое место */
+    }
+}
+
+/* 2. Применяем анимацию к тегу body */
+body {
+    /* Название анимации, длительность (0.5 секунды), эффект плавности */
+    animation: pageIn 0.5s ease-out forwards;
+}
+</style>
+</Head>
+<body>
+<div class = "NIK2026">
+  <h2><strong>На этой странице вы увидите фотографии с различных соревнований ,которые организовывал клуб NIKAO</strong></h2>
+  <br>
+  <br>
+  <br>
+  <br>
+  <h2>соревнования 2026 Nikao Open Chișinău</h2>
+  <br>
+  <br>
+  <div class = "gallery">
+  <img src = "nik26.jpg" alt = "картинка">
+  <img src = "nik261.jpg" alt = "картинка">
+  <img src = "nik262.jpg" alt = "картинка">
+  <img src = "nik263.jpg" alt = "картинка">
+  <img src = "nik264.jpg" alt = "картинка">
+  </div>
+  <br>
+  <br>
+  <h2>Соревнования 2025 NIKAO WINTER CUP</h2>
+  <div class = "gallery">
+    <img src = "nik251.jpg" alt = "картинка" >
+    <img src = "nik252.jpg" alt = "картинка" >
+    <img src = "nik253.jpg" alt = "картинка" >
+    <img src = "nik254.jpg" alt = "картинка" >
+    <img src = "nik255.jpg" alt = "картинка" >
+    </div>
+    <h2>Соревнования NIKAO OPEN Chișinău 2025 </h2>
+    <div class = "gallery">
+    <img src = "niko251.jpg" alt = "картинка" >
+    <img src = "niko252.jpg" alt = "картинка" >
+    <img src = "niko253.jpg" alt = "картинка" >
+    <img src = "niko254.jpg" alt = "картинка" >
+    <img src = "niko255.jpg" alt = "картинка" >
+    </div>
+
+
+</div>
+
+
+</body>
+</HTML>
+
+
+
+

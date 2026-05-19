@@ -1,0 +1,232 @@
+<HTML>
+<HEAD>
+  <style>
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+     font-family: Helvetica;
+  }
+</style>
+<nav align = "center" style = "background-color:black;padding: 20px;">
+<font face = "Helvetica">
+<a href = "index.html">Главная</a>
+<a href = "gallery.html">Фото галерея</a>
+<a href = "system.html">Система поясов</a>
+<a href = "about_us.html">О нас</a>
+</font>
+</nav>
+<style>
+    body{
+    margin: 0;  
+    padding: 0;
+   }
+   .baka{
+    margin: 20px;
+   }
+/* 1. Описываем анимацию через @keyframes */
+@keyframes pageIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px); /* Страница начинается чуть ниже */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    /* В конце встает на свое место */
+    }
+}
+
+/* 2. Применяем анимацию к тегу body */
+body {
+    /* Название анимации, длительность (0.5 секунды), эффект плавности */
+    animation: pageIn 0.5s ease-out forwards;
+}
+.button{
+    text-align: center; 
+    margin: 30px 0;
+}
+.button-cust{
+    background-color: #1a1a1a;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;       
+    cursor: pointer;
+    padding: 10px;
+}
+.quiz-hidden {
+    display: none;
+    opacity: 0;
+}
+
+/* Класс, который добавит JavaScript при клике — запускает анимацию */
+.quiz-visible {
+    display: block;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    animation: fadeInQuiz 0.6s ease-out forwards;
+}
+
+/* Анимация плавного проявления и подъема вверх */
+@keyframes fadeInQuiz {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Оформление карточек с вопросами */
+.quiz-card {
+    background: #f9f9f9;
+    border-left: 4px solid #ed1c24; /* Фирменный красный ITF */
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    text-align: left; /* Текст вопросов выравниваем по левому краю */
+}
+
+.quiz-options label {
+    display: inline-block;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+/* Оформление блока с финальным результатом */
+.quiz-result {
+    text-align: center;
+    background: #f4f4f4;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+</style>
+<Title>Тхэквондо - путь кулака и ноги</Title>
+</HEAD>
+<Body>
+<div class = "baka">
+<br>
+<font face = "Helvetica">
+<H1 align = "center" >Тхэквондо ITF:Путь руки и ноги</H1>
+</font>
+<hr style = "width:50%;height:6px;background-color: black" ></hr>
+<H3 align = "center"></H3>
+<p align = "center">
+<img src = "logo.png" alt = "простите тут должна была быть картинка:<" >
+</p>
+<p style = "line-height:2.0;">
+<img src = "photo1.jpg" alt = "тут мы должны были видить генерала Чхве Хон Хи" width = 400 height = 400 style="float: right;">
+<font face ="Helvetica">
+&nbsp;&nbsp;<B>Чхве Хон Хи</B> — одна из самых противоречивых и влиятельных фигур в истории боевых искусств. Его жизнь тесно связана не только с созданием тхэквондо, но и с политическими конфликтами,
+
+&nbsp;&nbsp;После окончания Второй мировой войны Корея освободилась от японской оккупации, и страна начала формировать собственную национальную идентичность. В этот период Чхве Хон Хи, будучи офицером армии Южной Кореи, активно занимался развитием боевых искусств. Он имел опыт изучения японского каратэ, а также был знаком с корейскими традиционными системами, такими как тхэккён. Стремясь создать единое национальное боевое искусство, он объединил различные техники и принципы, разработав собственную систему. В 1955 году он предложил название «тхэквондо», которое со временем стало символом корейской боевой культуры.<br>
+
+&nbsp;&nbsp;В течение последующих лет Чхве активно внедрял тхэквондо в армию и образовательные учреждения, создавая стандартизированную систему обучения. Он разработал комплекс форм <B>туль</B>, методику преподавания и философскую основу, благодаря чему тхэквондо стало не просто набором техник, а полноценным боевым искусством с идеологией. Кульминацией его работы стало создание в 1966 году Международной федерации тхэквондо (ITF) в Сеуле. Эта организация объединила различные страны и задала единые стандарты развития тхэквондо на международном уровне.<br>
+
+&nbsp;&nbsp;Однако успех сопровождался серьёзными политическими конфликтами. В Южной Корее в то время установился авторитарный режим под руководством <B>Пак Чон Хи</B>. Правительство стремилось контролировать все ключевые сферы, включая спорт и боевые искусства. Чхве Хон Хи, напротив, настаивал на независимости ITF и её международном характере. Ситуация обострилась, когда он начал продвигать тхэквондо за пределами Южной Кореи, включая контакты с Северной Кореей. В условиях холодной войны такие действия воспринимались как политически опасные и вызвали резкое недовольство властей.<br>
+
+&nbsp;&nbsp;В результате конфликта давление на Чхве усилилось, и в 1972 году он был вынужден покинуть страну. Он переехал в <B>Канаду</B>, где разместил штаб-квартиру ITF в Торонто. Этот шаг стал поворотным моментом: организация окончательно приобрела независимый международный статус и перестала быть связанной исключительно с Южной Кореей.<br>
+
+&nbsp;&nbsp;Находясь в Канаде, Чхве Хон Хи продолжил активную деятельность по распространению тхэквондо по всему миру. Он организовывал международные семинары, отправлял инструкторов в разные страны, проводил показательные выступления и способствовал открытию новых федераций. Несмотря на политические споры и критику, его усилия сыграли ключевую роль в глобализации ITF. Тхэквондо стало известно на всех континентах и превратилось в одно из самых популярных боевых искусств в мире.<br>
+
+&nbsp;&nbsp;Таким образом, история создания ITF — это не только путь развития спортивной дисциплины, но и отражение сложных политических процессов своего времени. Чхве Хон Хи сумел не только создать уникальную систему боевого искусства, но и отстоять её независимость, несмотря на давление со стороны государства. Его наследие продолжает жить и сегодня, оказывая влияние на миллионы людей, занимающихся тхэквондо по всему миру.
+</font>
+</p>
+<div class = "button">
+<button class = "button-cust" id="start-btn" onclick="startQuiz()">Пройти тест</button>
+<div id="quiz-container" class="quiz-hidden"></div>
+<script>
+// База вопросов по твоему тексту
+const quizData = [
+    {
+        question: "В каком году генерал Чой Хон Хи предложил название «тхэквондо»?",
+        options: ["1945 год", "1955 год", "1966 год"],
+        correct: 1
+    },
+    {
+        question: "Как называется комплекс форм (технических комплексов), разработанный генералом?",
+        options: ["Ката", "Пхумсэ", "Туль"],
+        correct: 2
+    },
+    {
+        question: "В какую страну вынужден был эмигрировать Чхве Хон Хи в 1972 году из-за политического давления?",
+        options: ["Канада", "США", "Северная Корея"],
+        correct: 0
+    }
+];
+
+function startQuiz() {
+    const container = document.getElementById('quiz-container');
+    const startBtn = document.getElementById('start-btn');
+    
+    // Если тест уже запущен, значит кнопка работает как "Проверить"
+    if (startBtn.innerText === "Проверить результат") {
+        checkAnswers();
+        return;
+    }
+
+    // Генерируем HTML для вопросов
+    let quizHtml = '<h3>Тест по истории ITF</h3>';
+    
+    quizData.forEach((item, index) => {
+        quizHtml += `
+            <div class="quiz-card">
+                <p><strong>Вопрос ${index + 1}:</strong> ${item.question}</p>
+                <div class="quiz-options">
+        `;
+        item.options.forEach((option, oIndex) => {
+            quizHtml += `
+                <label>
+                    <input type="radio" name="question${index}" value="${oIndex}">
+                    ${option}
+                </label><br>
+            `;
+        });
+        quizHtml += `</div></div>`;
+    });
+
+    // Вставляем сгенерированный код в контейнер и показываем его
+    container.innerHTML = quizHtml;
+    container.classList.remove('quiz-hidden');
+    container.classList.add('quiz-visible');
+    
+    // Меняем текст на кнопке
+    startBtn.innerText = "Проверить результат";
+}
+
+function checkAnswers() {
+    let score = 0;
+    
+    quizData.forEach((item, index) => {
+        const selected = document.querySelector(`input[name="question${index}"]:checked`);
+        if (selected && parseInt(selected.value) === item.correct) {
+            score++;
+        }
+    });
+
+    const container = document.getElementById('quiz-container');
+    const startBtn = document.getElementById('start-btn');
+
+    // Выводим результат
+    container.innerHTML = `
+        <div class="quiz-result">
+            <h3>Тест завершен!</h3>
+            <p>Вы правильно ответили на <strong>${score}</strong> из ${quizData.length} вопросов.</p>
+            <p>${score === quizData.length ? "Отлично! Вы прекрасно усвоили историю!" : "Неплохо, но можно перечитать текст еще раз."}</p>
+        </div>
+    `;
+    
+    // Возвращаем кнопку в исходное состояние
+    startBtn.innerText = "Пройти тест заново";
+}
+</script>
+</div>
+</div>
+
+</Body>
+</HTML>

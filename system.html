@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+  }
+</style>
+  <nav align = "center" style = "background-color:black;padding: 20px;">
+<font face = "Helvetica">
+<a href = "index.html">Главная</a>
+<a href = "gallery.html">Фото галерея</a>
+<a href = "system.html">Система поясов</a>
+<a href = "about_us.html">О нас</a>
+</font>
+</nav>
+    <title>Система Поясов</title>
+    <style>
+    body{
+    margin: 0;  
+    padding: 0;
+   }
+   .dattebane{
+    margin: 20px;
+   }
+   @keyframes pageIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px); /* Страница начинается чуть ниже */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);    /* В конце встает на свое место */
+    }
+}
+
+/* 2. Применяем анимацию к тегу body */
+body {
+    /* Название анимации, длительность (0.5 секунды), эффект плавности */
+    animation: pageIn 0.5s ease-out forwards;
+}
+.test-butt{
+     text-align: center; 
+    margin: 30px 0;
+}
+.butt-cust{
+   background-color: #1a1a1a;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;       
+    cursor: pointer;
+    padding: 10px;
+}
+.quiz-hidden { display: none; opacity: 0; }
+.quiz-visible {
+    display: block;
+    max-width: 750px;
+    margin: 30px auto;
+    animation: fadeInQuiz 0.5s ease-out forwards;
+}
+
+@keyframes fadeInQuiz {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Карточка вопроса в стиле ITF */
+.quiz-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #ed1c24; /* Красный акцент ITF */
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.quiz-question {
+    font-size: 1.05rem;
+    color: #1a1a1a;
+    margin-top: 0;
+}
+
+/* Красивые кликабельные строки вариантов ответов */
+.option-label {
+    display: flex;
+    align-items: center;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-label:hover {
+    background: #f1f1f1;
+    border-color: #1a1a1a; /* Черная рамка при наведении */
+}
+
+.option-label input[type="radio"] {
+    margin-right: 12px;
+    accent-color: #ed1c24; /* Красная точка выбора */
+}
+
+/* Финальный результат */
+.quiz-result {
+    background: #1a1a1a;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.quiz-result h3 {
+    color: #ed1c24;
+    margin-top: 0;
+    text-transform: uppercase;
+}
+.table-custom{
+  border-collapse: collapse;
+}
+</style>
+</head>
+
+<body>
+<div class = "dattebane">
+<h1 align = "center"><font face = "Helvetica">Иерархия поясов и Гупов</font></h1>
+<table width = 100% border = 1 class = "table-custom">
+    <tr><td align="center">Цвет</td><td align="center">Гуп(уровень)</td><td align="center">Туль</td></tr>
+     <tr><td align="center">Белый</td><td align="center">10Гуп</td><td align="center">Саджу-Чируги,Саджу-Макги</td></tr>
+     <tr><td align="center">Белый с жёлтой полоской</td><td align="center">9Гуп</td><td align="center">Чон-Джи</td></tr>
+      <tr><td align="center">Желтый</td><td align="center">8Гуп</td><td align="center">Дан-Гун</td></tr>
+      <tr><td align="center">Желтый с зелёной полоской</td><td align="center">7Гуп</td><td align="center">До-Сан</td></tr>
+       <tr><td align="center">Зелёный</td><td align="center">6Гуп</td><td align="center">Вон-Хё</td></tr>
+       <tr><td align="center">Зелёный с синей полоской</td><td align="center">5Гуп</td><td align="center">Юльгок</td></tr>
+        <tr><td align="center">Синий</td><td align="center">4Гуп</td><td align="center">Джун-гун</td></tr>
+        <tr><td align="center">Синий с красной полоской</td><td align="center">3Гуп</td><td align="center">Тэ-Ге</td></tr>
+         <tr><td align="center">Красный</td><td align="center">2Гуп</td><td align="center">Хва-Ранг</td></tr>
+         <tr><td align="center">Красный с черной полоской </td><td align="center">1Гуп</td><td align="center">Чунг-Му</td></tr>
+         <tr><td align="center">Черный</td><td align="center">1Дан</td><td align="center">Кван-Ге,По-Ун,Ге-Бек</td></tr>
+         <tr><td align="center">Черный</td><td align="center">2Дан</td><td align="center">Ый-Ам,Чун-Чжан,Джу-Че</td></tr>
+         <tr><td align="center">Черный</td><td align="center">3Дан</td><td align="center">Сам-Иль,Ю-Син,Чой-Ёнг</td></tr>
+         <tr><td align="center">Черный</td><td align="center">4Дан</td><td align="center">Йон-Ге,Уль-Джи,Мун-Му</td></tr>
+        <tr><td align="center">Черный</td><td align="center">5Дан</td><td align="center">Со-Зан,Се-Чжонг</td></tr>
+        <tr><td align="center">Черный</td><td align="center">6Дан</td><td align="center">Тонг-Ил</td></tr>
+</table>
+<p align = "right" style = "float: right;">
+  <img src = "kimano2.jpg" alt = "тут должно было быть кимано для Тхэквондо" style = "width: 500px;height: 300px;">
+</p>
+<font face ="Helvetica"><H2 align = "center">А что вообще символизируют эти пояса?</font><H2>
+    <ul>
+        <font face = "Helvetica">
+        <li>Белый - Чистый лист, отсутствие знаний.</li>
+        <li>Желтый - Земля, в которую посажено семя знаний.</li>
+        <li>Зелёный - Росток, начинающий свой путь.</li>
+        <li>Синий - Небо, к которому тянется окрепшее дерево.</li>
+        <li>Красный - Опасность, предупреждение о мастерстве.</li>
+        <li>Чёрный - Противоположность белому, зрелость и техника.</li>
+        </font>
+    </ul>
+   
+    <img src = "photo2.jpg" alt ="тут система поясов(должна была быть)" style = "width:100%;">
+  </div>
+  <div class = "test-butt">
+    <button class = "butt-cust" id="start-btn" onclick="startBeltQuiz()">Пройти тест </button>
+  <div id = "quiz-container" class="quiz-hidden"></div>
+  <script>
+const beltQuizData = [
+    {
+        question: "Какой туль соответствует самому первому уровню (10 Гып, белый пояс)?",
+        options: ["Чон-Джи", "Саджу-Чируги / Саджу-Макги", "Дан-Гун"],
+        correct: 1
+    },
+    {
+        question: "Какой уровень (Гып) соответствует зеленому поясу с синей полоской?",
+        options: ["7 Гып", "6 Гып", "5 Гып"],
+        correct: 2
+    },
+    {
+        question: "Какой туль обязан знать спортсмен, сдающий на синий пояс с красной полоской (3 Гып)?",
+        options: ["Тэ-Ге", "Джун-Гун", "Хва-Ранг"],
+        correct: 0
+    },
+    {
+        question: "Что символизирует Красный пояс согласно философии тхэквондо?",
+        options: ["Небо, к которому тянется окрепшее дерево", "Землю, в которую посажено семя знаний", "Опасность, предупреждение о мастерстве"],
+        correct: 2
+    },
+    {
+        question: "Какие тули изучаются на уровне 3 Дана (черный пояс)?",
+        options: ["Кван-Ге, По-Ун, Ге-Бек", "Сам-Иль, Ю-Син, Чой-Ёнг", "Йон-Ге, Уль-Джи, Мун-Му"],
+        correct: 1
+    }
+];
+
+function startBeltQuiz() {
+    const container = document.getElementById('quiz-container');
+    const startBtn = document.getElementById('start-btn');
+    
+    if (startBtn.innerText === "Проверить результат") {
+        checkBeltAnswers();
+        return;
+    }
+
+    let quizHtml = '<h3 style="text-align:center; margin-bottom: 25px;">Тест: Иерархия Поясов и Тулей ITF</h3>';
+    
+    beltQuizData.forEach((item, index) => {
+        quizHtml += `
+            <div class="quiz-card">
+                <p class="quiz-question"><strong>Вопрос ${index + 1}:</strong> ${item.question}</p>
+                <div class="quiz-options">
+        `;
+        item.options.forEach((option, oIndex) => {
+            quizHtml += `
+                <label class="option-label">
+                    <input type="radio" name="belt_q${index}" value="${oIndex}">
+                    <span>${option}</span>
+                </label>
+            `;
+        });
+        quizHtml += `</div></div>`;
+    });
+
+    container.innerHTML = quizHtml;
+    container.classList.remove('quiz-hidden');
+    container.classList.add('quiz-visible');
+    
+    startBtn.innerText = "Проверить результат";
+}
+
+function checkBeltAnswers() {
+    let score = 0;
+    
+    beltQuizData.forEach((item, index) => {
+        const selected = document.querySelector(`input[name="belt_q${index}"]:checked`);
+        if (selected && parseInt(selected.value) === item.correct) {
+            score++;
+        }
+    });
+
+    const container = document.getElementById('quiz-container');
+    const startBtn = document.getElementById('start-btn');
+
+    let totalQuestions = beltQuizData.length;
+    let finalRating = "";
+
+    // Текст подстраивается под количество правильных ответов
+    if (score === totalQuestions) {
+        finalRating = "Отлично! Вы прекрасно усвоили иерархию поясов!";
+    } else {
+        finalRating = "Неплохо, но можно перечитать текст еще раз.";
+    }
+
+    // ИСПРАВЛЕНО: Структура вывода точно как на скриншоте
+    container.innerHTML = `
+        <div class="quiz-result-card">
+            <h2>Тест завершен!</h2>
+            <p>Вы правильно ответили на <strong>${score}</strong> из ${totalQuestions} вопросов.</p>
+            <p>${finalRating}</p>
+        </div>
+    `;
+    
+    startBtn.innerText = "Пройти тест заново";
+}
+</script>
+</div>
+</body>
+</html>
